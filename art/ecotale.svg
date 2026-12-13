@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="400" height="101" viewBox="0 0 400 101" role="img" aria-labelledby="banner-title">
+  <title id="banner-title">EcoTale</title>
+  <defs>
+    <clipPath id="banner">
+      <rect x="20" y="9" width="358" height="83" rx="11"/>
+    </clipPath>
+    <!-- Shared TALE mark: never re-typeset or reposition. -->
+    <path id="tale-mark" fill-rule="evenodd" d="M222 29h30v8h-9v35h-12V37h-9z
+      M258 29h30v43h-13V54h-4v18h-13z M271 37v9h4v-9z
+      M294 29h13v35h13v8h-26z M326 29h30v8h-17v9h12v8h-12v10h17v8h-30z"/>
+    <!-- Mod prefix: Bebas Neue Regular, converted to outlines. -->
+    <path id="mod-prefix" d="M82.33 27 L97.76 27 L97.76 33.43 L87.99 33.43 L87.99 45 L95.76 45 L95.76 51.43 L87.99 51.43 L87.99 65.57
+        L97.76 65.57 L97.76 72 L82.33 72 Z M108.81 72.64 C106.11 72.64 104.04 71.68 102.62 69.75 C101.2 67.82
+        100.49 65.1 100.49 61.58 L100.49 37.42 C100.49 33.9 101.2 31.18 102.62 29.25 C104.04 27.32 106.11 26.36
+        108.81 26.36 C111.52 26.36 113.59 27.32 115.01 29.25 C116.43 31.18 117.15 33.9 117.15 37.42 L117.15 42.17
+        L111.8 42.17 L111.8 36.96 C111.8 34.18 110.86 32.79 108.98 32.79 C107.09 32.79 106.15 34.18 106.15 36.96
+        L106.15 62.1 C106.15 64.84 107.09 66.21 108.98 66.21 C110.86 66.21 111.8 64.84 111.8 62.1 L111.8 55.23
+        L117.15 55.23 L117.15 61.58 C117.15 65.1 116.43 67.82 115.01 69.75 C113.59 71.68 111.52 72.64 108.81
+        72.64 Z M129.08 72.64 C126.3 72.64 124.18 71.66 122.7 69.69 C121.23 67.72 120.49 64.93 120.49 61.33
+        L120.49 37.67 C120.49 34.07 121.23 31.29 122.7 29.32 C124.18 27.35 126.3 26.36 129.08 26.36 C131.86 26.36
+        133.98 27.35 135.45 29.32 C136.93 31.29 137.67 34.07 137.67 37.67 L137.67 61.33 C137.67 64.93 136.93
+        67.72 135.45 69.69 C133.98 71.66 131.86 72.64 129.08 72.64 Z M129.08 66.21 C131.04 66.21 132.01 64.74
+        132.01 61.77 L132.01 37.23 C132.01 34.27 131.04 32.79 129.08 32.79 C127.12 32.79 126.15 34.27 126.15
+        37.23 L126.15 61.77 C126.15 64.74 127.12 66.21 129.08 66.21 Z"/>
+  </defs>
+
+  <g clip-path="url(#banner)">
+    <!-- Meadow: grass terraces and a new shoot. -->
+    <rect x="20" y="9" width="180" height="83" fill="#354d38"/>
+    <path fill="#3e593e" d="M20 9h45v11h38v10h27v12h70V9z M20 66h42v-9h27v-8h62v16h49v27H20z"/>
+    <path fill="#496346" d="M20 9h32v8H20z M66 9h29v10H66z M36 27h27v10H36z M67 36h23v10H67z
+      M116 20h28v8h-28z M168 9h32v14h-32z M20 72h34v11H20z M67 75h26v17H67z
+      M114 77h21v8h-21z M169 76h31v16h-31z"/>
+    <path fill="#2f4434" d="M20 43h25v14H20z M54 49h17v8H54z M96 61h24v9H96z M147 70h19v10h-19z
+      M32 83h35v9H32z M101 85h24v7h-24z M180 68h20v8h-20z"/>
+    <path fill="#638158" transform="translate(12)"
+      d="M154 68h6V42h14v-8h8V20h-14v6h-8v8h-6v16h-6V38h-8v-6h-15v12h7v8h16v7h6z"/>
+    <path fill="#759168" transform="translate(12)" d="M168 20h14v6h-14z M125 32h15v6h-15z"/>
+    <path fill="#597452" d="M28 26h5v6h-5z M41 21h7v4h-7z M26 65h9v4h-9z
+      M50 79h7v4h-7z M108 74h8v4h-8z M181 56h8v4h-8z M176 81h6v4h-6z"/>
+
+    <!-- Mod-specific background color is the only variable on the right. -->
+    <rect id="tale-background" x="200" y="9" width="178" height="83" fill="#507650"/>
+    <path d="M200 10h178 M200 90h178" fill="none" stroke="#fff" stroke-opacity=".22"/>
+  </g>
+  <rect x="20.5" y="9.5" width="357" height="82" rx="10.5" fill="none" stroke="#172e3c" stroke-opacity=".4"/>
+
+  <use xlink:href="#mod-prefix" y="3" fill="#163043" opacity=".65"/>
+  <use xlink:href="#mod-prefix" fill="#fff"/>
+  <use xlink:href="#tale-mark" y="3" fill="#163043" opacity=".65"/>
+  <use xlink:href="#tale-mark" fill="#fff"/>
+</svg>
